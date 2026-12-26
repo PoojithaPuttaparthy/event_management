@@ -30,7 +30,7 @@ public class EventController {
 
     @GetMapping("/events/{id}")
     public Event getEventById(@PathVariable int id){
-        eventService.getElementById(id);
+        return eventService.getElementById(id);
     }
 
     @PutMapping("/events/{id}")
